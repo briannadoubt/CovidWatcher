@@ -24,4 +24,4 @@ jobs:
           persist-credentials: false
       - run: |
           xcodebuild -version
-          xcodebuild -project "COVID-19 Watcher.xcodeproj" -target "COVID-19 Watcher" -configuration Debug -sdk iphonesimulator CODE_SIGNING_ALLOWED=NO CODE_SIGNING_REQUIRED=NO build
+          xcodebuild -project "COVID-19 Watcher.xcodeproj" -scheme "COVID-19 Watcher" -configuration Debug -destination 'generic/platform=iOS Simulator' CODE_SIGNING_ALLOWED=NO CODE_SIGNING_REQUIRED=NO build
